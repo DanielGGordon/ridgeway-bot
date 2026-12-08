@@ -1,8 +1,8 @@
 {
   "name": "ridgeway-bot",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
-  "description": "Drives the 7321ridgeway.com member portal (parking block reports) through Playwright",
+  "description": "Drives the 7321ridgeway.com member portal (parking block reports, large-room requests) through Playwright",
   "bin": {
     "ridgeway": "bin/ridgeway.mjs"
   },
